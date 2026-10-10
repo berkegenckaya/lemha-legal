@@ -3,82 +3,215 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lemha Privacy Policy</title>
-<style>
-  :root { --bg:#f6f1e7; --fg:#1d2b24; --muted:#5b6b62; --accent:#1f4d3a; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#14201b; --fg:#ece6d8; --muted:#a3b2a9; --accent:#d9b86c; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 -apple-system, system-ui, "Helvetica Neue", sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:32px 20px 64px; }
-  h1 { font-size:28px; margin:0 0 4px; color:var(--accent); }
-  h2 { font-size:19px; margin:28px 0 6px; }
-  p, li { margin:6px 0; }
-  .muted { color:var(--muted); font-size:14px; }
-  nav a { margin-right:14px; color:var(--accent); font-weight:600; }
-  section { padding-top:8px; }
-  hr { border:0; border-top:1px solid color-mix(in srgb, var(--fg) 20%, transparent); margin:40px 0; }
-</style>
+<title>Lemha: Quran verses and authentic hadith on your Lock Screen</title>
+<meta name="description" content="Lemha puts Quran verses and authentic hadith on your iPhone Lock Screen and Home Screen, with their source, matched to the time of day. In Turkish, English and Arabic.">
+<meta property="og:title" content="Lemha: a verse at every glance">
+<meta property="og:description" content="Quran verses and authentic hadith on your iPhone Lock Screen. Sourced, and on time.">
+<meta property="og:image" content="https://berkegenckaya.github.io/lemha-legal/assets/share_q94_6_cream_en.jpg">
+<meta name="theme-color" content="#1F3D34">
+<!-- When the app is live, add: <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-<nav><a href="#en">English</a><a href="#tr">Türkçe</a><a href="#ar">العربية</a></nav>
 
-<section id="en">
-<h1>Lemha Privacy Policy</h1>
-<p class="muted">Last updated: October 6, 2026</p>
-<p>Lemha shows Quran verses and authentic hadith on your Home Screen and Lock Screen. Your privacy is simple: <strong>we do not collect any data.</strong></p>
-<h2>What we collect</h2>
-<p>Nothing. Lemha has no accounts, no servers, no analytics, no advertising and no tracking. We never receive your name, email, location, device identifiers or usage data.</p>
-<h2>What stays on your device</h2>
-<p>Your choices (language, selected need, widget theme, text size, onboarding state and premium status) are stored only on your iPhone, in the app and its widget through a shared App Group. They are never sent anywhere.</p>
-<h2>Purchases</h2>
-<p>Subscriptions and purchases are processed entirely by Apple through the App Store. We do not see or store your payment details. Apple tells the app on your device whether Premium is active. You can manage or cancel subscriptions in your App Store account settings.</p>
-<h2>Children</h2>
-<p>Lemha does not collect personal information from anyone, including children.</p>
-<h2>Changes</h2>
-<p>If this policy ever changes, the new version will be published on this page with an updated date.</p>
-<h2>Contact</h2>
-<p>Questions: <a href="mailto:berkegenckaya@gmail.com">berkegenckaya@gmail.com</a></p>
+<header class="hero">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="assets/icon.png" alt=""><b>Lemha</b><span>لمحة</span></a>
+    <nav>
+      <a class="hide-sm" href="#features" data-t="navFeatures">Features</a>
+      <a href="support/" data-keep-lang="support/" data-t="navSupport">Support</a>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="ar">ع</button>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow" data-t="eyebrow">Lock Screen widget for iPhone</p>
+      <h1 data-t="h1">A verse, at every glance.</h1>
+      <p class="lead" data-t="lead"></p>
+      <a class="cta" data-cta aria-disabled="true">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.88-1.28 1.24-2.52 1.26-2.59-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+        <span></span>
+      </a>
+      <p class="fine" data-t="fine"></p>
+    </div>
+    <div class="phone"><img data-img="assets/today_{lang}.jpg" data-alt="altToday" alt=""></div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <h2 data-t="featTitle"></h2>
+    <p class="section-lead" data-t="featLead"></p>
+    <div class="features">
+      <div class="feature">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3 data-t="f1t"></h3><p data-t="f1"></p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3 data-t="f2t"></h3><p data-t="f2"></p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 8h6M9 12h5"/></svg></div>
+        <h3 data-t="f3t"></h3><p data-t="f3"></p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3 data-t="f4t"></h3><p data-t="f4"></p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<hr>
+<div class="verse">
+  <div class="wrap">
+    <p class="ar">أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ</p>
+    <p class="tr" data-t="verseText"></p>
+    <div class="src" data-t="verseSrc"></div>
+  </div>
+</div>
 
-<section id="tr" lang="tr">
-<h1>Lemha Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 6 Ekim 2026</p>
-<p>Lemha, Ana Ekranınızda ve Kilit Ekranınızda Kur'an ayetlerini ve sahih hadisleri gösterir. Gizlilik konusunda durum basit: <strong>hiçbir veri toplamıyoruz.</strong></p>
-<h2>Ne topluyoruz</h2>
-<p>Hiçbir şey. Lemha'da hesap, sunucu, analitik, reklam veya takip yoktur. Adınızı, e-postanızı, konumunuzu, cihaz tanımlayıcılarınızı veya kullanım verilerinizi hiçbir zaman almayız.</p>
-<h2>Cihazınızda kalanlar</h2>
-<p>Tercihleriniz (dil, seçilen ihtiyaç, widget teması, yazı boyutu, tanıtım durumu ve premium durumu) yalnızca iPhone'unuzda, uygulama ile widget arasında paylaşılan App Group içinde saklanır. Hiçbir yere gönderilmez.</p>
-<h2>Satın alımlar</h2>
-<p>Abonelikler ve satın alımlar tamamen Apple tarafından App Store üzerinden işlenir. Ödeme bilgilerinizi görmeyiz ve saklamayız. Premium'un aktif olup olmadığını Apple cihazınızdaki uygulamaya bildirir. Abonelikleri App Store hesap ayarlarından yönetebilir veya iptal edebilirsiniz.</p>
-<h2>Çocuklar</h2>
-<p>Lemha, çocuklar dahil hiç kimseden kişisel bilgi toplamaz.</p>
-<h2>Değişiklikler</h2>
-<p>Bu politika değişirse yeni sürüm güncel tarihle bu sayfada yayınlanır.</p>
-<h2>İletişim</h2>
-<p>Sorularınız için: <a href="mailto:berkegenckaya@gmail.com">berkegenckaya@gmail.com</a></p>
+<section class="alt">
+  <div class="wrap split">
+    <div>
+      <h2 data-t="tafTitle"></h2>
+      <p class="section-lead" data-t="tafLead"></p>
+      <p class="note" data-t="tafNote"></p>
+    </div>
+    <div class="phone"><img data-img="assets/detail_{lang}.jpg" data-alt="altDetail" alt="" loading="lazy"></div>
+  </div>
 </section>
 
-<hr>
-
-<section id="ar" lang="ar" dir="rtl">
-<h1>سياسة الخصوصية في لمحة</h1>
-<p class="muted">آخر تحديث: ٦ أكتوبر ٢٠٢٦</p>
-<p>يعرض تطبيق «لمحة» آيات القرآن والأحاديث الصحيحة على شاشتك الرئيسية وشاشة القفل. الخصوصية هنا بسيطة: <strong>نحن لا نجمع أي بيانات.</strong></p>
-<h2>ما الذي نجمعه</h2>
-<p>لا شيء. لا توجد حسابات ولا خوادم ولا تحليلات ولا إعلانات ولا تتبّع. لا نستلم اسمك أو بريدك أو موقعك أو معرّفات جهازك أو بيانات استخدامك.</p>
-<h2>ما يبقى على جهازك</h2>
-<p>تُحفظ اختياراتك (اللغة، الموضوع المختار، مظهر الودجت، حجم الخط، حالة التعريف وحالة الاشتراك المميز) على جهاز iPhone فقط، داخل التطبيق والودجت عبر App Group مشترك. ولا تُرسل إلى أي جهة.</p>
-<h2>المشتريات</h2>
-<p>تتم معالجة الاشتراكات والمشتريات بالكامل بواسطة Apple عبر App Store. لا نرى بيانات الدفع ولا نخزّنها. تُعلِم Apple التطبيق على جهازك إن كان الاشتراك المميز فعّالًا. يمكنك إدارة الاشتراكات أو إلغاؤها من إعدادات حساب App Store.</p>
-<h2>الأطفال</h2>
-<p>لا يجمع التطبيق معلومات شخصية من أي شخص، بمن فيهم الأطفال.</p>
-<h2>التغييرات</h2>
-<p>إذا تغيّرت هذه السياسة فسيُنشر الإصدار الجديد في هذه الصفحة مع تاريخ محدّث.</p>
-<h2>التواصل</h2>
-<p>للاستفسار: <a href="mailto:berkegenckaya@gmail.com">berkegenckaya@gmail.com</a></p>
+<section>
+  <div class="wrap split">
+    <div>
+      <h2 data-t="needTitle"></h2>
+      <p class="section-lead" data-t="needLead"></p>
+      <div class="chips" data-t="needChips"></div>
+      <p class="note" data-t="freeNote"></p>
+    </div>
+    <div class="phone"><img data-img="assets/library_{lang}.jpg" data-alt="altLibrary" alt="" loading="lazy"></div>
+  </div>
 </section>
-</main>
+
+<section class="alt">
+  <div class="wrap split">
+    <div class="cards">
+      <img data-img="assets/share_q94_6_cream_{lang}.jpg" alt="" loading="lazy">
+      <img data-img="assets/share_b5997_night_{lang}.jpg" alt="" loading="lazy">
+      <img data-img="assets/share_q2_152_sand_{lang}.jpg" alt="" loading="lazy">
+      <img data-img="assets/share_q93_3_navy_{lang}.jpg" alt="" loading="lazy">
+      <img data-img="assets/share_q26_80_rose_{lang}.jpg" alt="" loading="lazy">
+      <img data-img="assets/friday0_{lang}.jpg" alt="" loading="lazy">
+    </div>
+    <div>
+      <h2 data-t="shareTitle"></h2>
+      <p class="section-lead" data-t="shareLead"></p>
+      <a class="cta" data-cta aria-disabled="true"><span></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lemha · <a href="mailto:berkegenckaya@gmail.com">berkegenckaya@gmail.com</a></span>
+    <nav>
+      <a href="support/" data-keep-lang="support/" data-t="navSupport">Support</a>
+      <a href="privacy/" data-t="navPrivacy">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// Copy mirrors the app's own wording (Shared/L10n.swift) and store text (store/metadata.md).
+window.STR = {
+  tr: {
+    title: "Lemha: Kilit ekranında ayet ve sahih hadis",
+    navFeatures: "Özellikler", navSupport: "Destek", navPrivacy: "Gizlilik",
+    eyebrow: "iPhone için kilit ekranı widget'ı",
+    h1: "Her bakışta,<br>bir ayet.",
+    lead: "Lemha, Kur'an ayetlerini ve sahih hadisleri kilit ekranına ve ana ekranına getirir. Kaynağıyla, vaktinde.",
+    ctaSoon: "Yakında App Store'da", ctaLive: "App Store'dan indir",
+    fine: "Ücretsiz · iPhone · Türkçe, English, العربية",
+    altToday: "Lemha uygulamasında Bugün ekranı", altDetail: "Ayet, meal ve tefsir", altLibrary: "Kütüphane: ayet ve hadisler",
+    featTitle: "Telefonuna günde onlarca kez bakıyorsun.",
+    featLead: "Her seferinde bir ayet ya da hadis görsen? Lemha kısa, kaynağı belli metinleri günün saatine göre seçer.",
+    f1t: "Kaynağı belli", f1: "Her hadisin altında nereden geldiği ve derecesi yazar. Yalnızca sahih ve hasen hadisler.",
+    f2t: "Vaktine göre", f2: "Sabah güne başlarken, akşam gün biterken. Cuma ve Ramazan'da o güne özel.",
+    f3t: "Arapça aslıyla", f3: "Arapça aslı her zaman yanında. Elmalılı Hamdi Yazır meali, istersen yalnızca Arapça.",
+    f4t: "Veri toplamaz", f4: "Hesap yok, reklam yok, takip yok. Tercihlerin yalnızca iPhone'unda kalır.",
+    verseText: "Evet, iyi bilin ki, kalbler Allah'ın zikri ile yatışır.", verseSrc: "Ra'd 13:28",
+    tafTitle: "Her ayetin tefsiri yanında.",
+    tafLead: "Widget'a dokun, ayet açılsın. El-Muhtasar tefsiri tek dokunuşla, ayetin hemen altında.",
+    tafNote: "El-Muhtasar fi't-Tefsîr, Kur'an Araştırmaları Tefsir Merkezi (QuranEnc.com).",
+    needTitle: "Kalbin bugün neye ihtiyaç duyuyor?",
+    needLead: "İhtiyacını seç, widget'ın ona göre değişsin. İhtiyaç modu ve 5 premium tema Lemha Premium ile.",
+    needChips: "<span class='chip'>Sabır</span><span class='chip'>Şükür</span><span class='chip on'>Umut</span><span class='chip'>Huzur</span><span class='chip'>Tövbe</span><span class='chip'>İlim ve sınav</span><span class='chip'>Şifa</span><span class='chip'>Teselli</span><span class='chip'>Aile</span><span class='chip'>Rızık</span>",
+    freeNote: "Kur'an ve hadis içeriği herkese her zaman ücretsiz.",
+    shareTitle: "Günaydın mesajı yerine bir ayet gönder.",
+    shareLead: "Her ayet ve hadis şık bir görsel olur. Cuma günleri için 5 tebrik kartı. Hikâyene, aile grubuna ya da bir dostuna, tek dokunuşla."
+  },
+  en: {
+    title: "Lemha: Quran verses and authentic hadith on your Lock Screen",
+    navFeatures: "Features", navSupport: "Support", navPrivacy: "Privacy",
+    eyebrow: "Lock Screen widget for iPhone",
+    h1: "A verse,<br>at every glance.",
+    lead: "Lemha puts Quran verses and authentic hadith on your Lock Screen and Home Screen. Sourced, and on time.",
+    ctaSoon: "Coming soon to the App Store", ctaLive: "Download on the App Store",
+    fine: "Free · iPhone · Türkçe, English, العربية",
+    altToday: "The Today screen in Lemha", altDetail: "Verse, translation and tafsir", altLibrary: "Library of verses and hadith",
+    featTitle: "You check your phone dozens of times a day.",
+    featLead: "What if every glance showed you a verse or a hadith? Lemha picks short, sourced texts to match the time of day.",
+    f1t: "Clear source", f1: "Every hadith shows where it comes from and how it is graded. Only sahih and hasan hadith.",
+    f2t: "Changes with the hour", f2: "One for starting the day, one for ending it. Special ones on Fridays and in Ramadan.",
+    f3t: "With the Arabic original", f3: "The Arabic text is always shown, with Pickthall's English translation.",
+    f4t: "No data collected", f4: "No accounts, no ads, no tracking. Your choices stay on your iPhone.",
+    verseText: "Verily in the remembrance of Allah do hearts find rest!", verseSrc: "Ar-Ra'd 13:28",
+    tafTitle: "Every verse comes with its tafsir.",
+    tafLead: "Tap the widget and the verse opens, with the Al-Mukhtasar tafsir one tap away.",
+    tafNote: "Al-Mukhtasar in Interpreting the Noble Quran, Tafsir Center for Quranic Studies (QuranEnc.com).",
+    needTitle: "What does your heart need today?",
+    needLead: "Pick a need and your widget follows it. Needs mode and 5 premium themes come with Lemha Premium.",
+    needChips: "<span class='chip'>Patience</span><span class='chip'>Gratitude</span><span class='chip on'>Hope</span><span class='chip'>Peace of mind</span><span class='chip'>Forgiveness</span><span class='chip'>Study &amp; exams</span><span class='chip'>Healing</span><span class='chip'>Comfort in loss</span><span class='chip'>Family</span><span class='chip'>Provision</span>",
+    freeNote: "Quran and hadith content is always free for everyone.",
+    shareTitle: "Send a verse instead of a “good morning” text.",
+    shareLead: "Every verse and hadith becomes a beautiful image, plus 5 Friday greeting cards. Share to your story, your family group or a friend in one tap."
+  },
+  ar: {
+    title: "لمحة: آيات القرآن والأحاديث الصحيحة على شاشة القفل",
+    navFeatures: "المزايا", navSupport: "الدعم", navPrivacy: "الخصوصية",
+    eyebrow: "ودجت لشاشة القفل على iPhone",
+    h1: "في كل لمحة،<br>آية.",
+    lead: "يعرض تطبيق «لمحة» آيات القرآن والأحاديث الصحيحة على شاشة القفل والشاشة الرئيسية، بمصدرها وفي وقتها.",
+    ctaSoon: "قريبًا على App Store", ctaLive: "حمّله من App Store",
+    fine: "مجاني · iPhone · العربية، English، Türkçe",
+    altToday: "شاشة «اليوم» في تطبيق لمحة", altDetail: "الآية مع تفسيرها", altLibrary: "مكتبة الآيات والأحاديث",
+    featTitle: "تنظر إلى هاتفك عشرات المرات كل يوم.",
+    featLead: "ماذا لو رأيت آية أو حديثًا في كل نظرة؟ يختار «لمحة» نصوصًا قصيرة موثّقة المصدر بحسب وقت يومك.",
+    f1t: "مصدر واضح", f1: "كل حديث يُذكر مصدره ودرجته. أحاديث صحيحة وحسنة فقط.",
+    f2t: "يتغيّر بحسب الوقت", f2: "واحدة لبداية اليوم وأخرى لختامه، ومختارات خاصة في الجمعة ورمضان.",
+    f3t: "بالرسم العثماني", f3: "نص القرآن من Tanzil بالرسم العثماني، بخط أميري الواضح.",
+    f4t: "لا نجمع أي بيانات", f4: "لا حسابات ولا إعلانات ولا تتبّع. تبقى اختياراتك على جهازك فقط.",
+    verseText: "", verseSrc: "الرعد ١٣:٢٨",
+    tafTitle: "كل آية ومعها تفسيرها.",
+    tafLead: "اضغط على الودجت لتُفتح الآية، والتفسير المختصر على بُعد لمسة.",
+    tafNote: "المختصر في تفسير القرآن الكريم، مركز تفسير للدراسات القرآنية (QuranEnc.com).",
+    needTitle: "ماذا يحتاج قلبك اليوم؟",
+    needLead: "اختر حاجتك ويتغيّر الودجت معها. وضع الحاجات و٥ مظاهر مميزة متاحة مع Lemha Premium.",
+    needChips: "<span class='chip'>الصبر</span><span class='chip'>الشكر</span><span class='chip on'>الرجاء</span><span class='chip'>الطمأنينة</span><span class='chip'>التوبة</span><span class='chip'>العلم</span><span class='chip'>الشفاء</span><span class='chip'>العزاء</span><span class='chip'>الأسرة</span><span class='chip'>الرزق</span>",
+    freeNote: "محتوى القرآن والحديث مجاني للجميع دائمًا.",
+    shareTitle: "أرسل آية بدلًا من رسالة «صباح الخير».",
+    shareLead: "كل آية وحديث تصبح صورة أنيقة، ومعها ٥ بطاقات لتهنئة الجمعة. شاركها في قصتك أو مجموعة العائلة أو لصديق بلمسة واحدة."
+  }
+};
+</script>
+<script src="assets/i18n.js"></script>
 </body>
 </html>

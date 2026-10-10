@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemha Support</title>
+<meta name="description" content="Help with Lemha: adding the widget, purchases, sources and contact.">
+<meta name="theme-color" content="#1F3D34">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap bar">
+  <a class="brand" href="../" data-keep-lang="../"><img src="../assets/icon.png" alt=""><b>Lemha</b><span>لمحة</span></a>
+  <nav>
+    <a href="../privacy/" data-t="navPrivacy">Privacy</a>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="ar">ع</button>
+    </div>
+  </nav>
+</div>
+
+<main class="wrap">
+  <div class="page-head">
+    <h2 data-t="h">Support</h2>
+    <p class="section-lead" data-t="lead"></p>
+  </div>
+  <div class="faq">
+    <details open><summary data-t="q1"></summary><div class="a" data-t="a1"></div></details>
+    <details><summary data-t="q2"></summary><div class="a" data-t="a2"></div></details>
+    <details><summary data-t="q3"></summary><div class="a" data-t="a3"></div></details>
+    <details><summary data-t="q4"></summary><div class="a" data-t="a4"></div></details>
+    <details><summary data-t="q5"></summary><div class="a" data-t="a5"></div></details>
+    <details><summary data-t="q6"></summary><div class="a" data-t="a6"></div></details>
+    <details><summary data-t="q7"></summary><div class="a" data-t="a7"></div></details>
+    <details><summary data-t="q8"></summary><div class="a" data-t="a8"></div></details>
+    <details><summary data-t="q9"></summary><div class="a" data-t="a9"></div></details>
+    <div class="contact" data-t="contact"></div>
+  </div>
+</main>
+
+<footer style="margin-top:56px">
+  <div class="wrap">
+    <span>© 2026 Lemha</span>
+    <nav><a href="../" data-keep-lang="../">Lemha</a><a href="../privacy/" data-t="navPrivacy">Privacy</a></nav>
+  </div>
+</footer>
+
+<script>
+// Steps and labels match the app's in-app help (Shared/L10n.swift: widget.lock, widget.home, restore, legal, sources).
+var MAIL = "<a href='mailto:berkegenckaya@gmail.com?subject=Lemha'>berkegenckaya@gmail.com</a>";
+window.STR = {
+  tr: {
+    title: "Lemha Destek", navPrivacy: "Gizlilik", h: "Destek",
+    lead: "Sık sorulan sorular ve iletişim. Cevabını bulamazsan bize yaz, genellikle 1-2 gün içinde döneriz.",
+    q1: "Kilit ekranına widget'ı nasıl eklerim?",
+    a1: "<ol><li>Kilit ekranına uzun bas, <b>Özelleştir</b>'e dokun.</li><li><b>Kilit Ekranı</b>'nı seç, saatin altındaki alana dokun.</li><li>Listeden <b>Lemha</b>'yı ekle.</li></ol>Kilit ekranında iOS'un izin verdiği yazı boyutu sabittir; bu yüzden orada yalnızca kısa ayet ve hadisler gösterilir.",
+    q2: "Ana ekrana nasıl eklerim?",
+    a2: "Ana ekranda boş bir yere uzun bas, sol üstteki <b>+</b>'ya dokun, <b>Lemha</b>'yı seç. Tema, yazı boyutu ve Arapça metni uygulamadaki <b>Widget'ı düzenle</b> ekranından değiştirebilirsin.",
+    q3: "Widget yenilenmiyor ya da hep aynı ayeti gösteriyor.",
+    a3: "Widget'ların ne zaman yenileneceğine iOS karar verir. Lemha'yı bir kez açmak genellikle yeter. Düzelmezse widget'ı kaldırıp tekrar ekle. Düşük Güç Modu yenilemeyi geciktirebilir.",
+    q4: "Satın aldığım Premium görünmüyor.",
+    a4: "Uygulamada <b>Ayarlar → Satın alımları geri yükle</b>'ye dokun. Aynı Apple Kimliği ile giriş yaptığından emin ol. Aile Paylaşımı ya da ebeveyn onayı bekleyen satın almalar onaylandıktan sonra kendiliğinden açılır.",
+    q5: "Aboneliğimi nasıl iptal ederim?",
+    a5: "iPhone'da <b>Ayarlar → [adın] → Abonelikler → Lemha</b>. Aylık ve yıllık abonelikler, dönem bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir. Ödemeleri Apple işler; biz ödeme bilgini görmeyiz.",
+    q6: "Ücretsiz sürümde neler var?",
+    a6: "Kur'an ve hadis içeriğinin tamamı, kilit ekranı ve ana ekran widget'ları, tefsir, paylaşım kartları ve Cuma özellikleri ücretsizdir. Premium; ihtiyaç modunu (10 başlık) ve 5 premium temayı açar.",
+    q7: "Metinler nereden geliyor?",
+    a7: "Kur'an metni: Tanzil (Osmanî hat). Meal: Elmalılı Hamdi Yazır (TR), Pickthall (EN). Tefsir: El-Muhtasar fi't-Tefsîr, Kur'an Araştırmaları Tefsir Merkezi (QuranEnc.com). Hadisler: Buhârî, Müslim, Tirmizî, Ebû Dâvûd ve Nevevî'nin Kırk Hadis'i; yalnızca sahih ve hasen olanlar, her birinde kaynak ve derece yazar. Kesilen yerler … ile gösterilir.",
+    q8: "Bir metinde hata buldum.",
+    a8: "Lütfen ayetin ya da hadisin kaynağını (ör. Bakara 2:153, Buhârî 69) ve gördüğün hatayı " + MAIL + " adresine yaz. Her bildirimi kontrol edip bir sonraki güncellemede düzeltiriz.",
+    q9: "Verilerim toplanıyor mu?",
+    a9: "Hayır. Lemha'da hesap, sunucu, analitik, reklam ya da takip yoktur. Ayrıntılar <a href='../privacy/#tr'>gizlilik politikasında</a>.",
+    contact: "<b>Hâlâ yardım lazım mı?</b><br>Bize " + MAIL + " adresinden yaz. Kullandığın iPhone modelini ve iOS sürümünü eklersen daha hızlı yardımcı olabiliriz."
+  },
+  en: {
+    title: "Lemha Support", navPrivacy: "Privacy", h: "Support",
+    lead: "Frequently asked questions and contact. If you can't find an answer, write to us. We usually reply within 1–2 days.",
+    q1: "How do I add the widget to my Lock Screen?",
+    a1: "<ol><li>Touch and hold the Lock Screen, then tap <b>Customize</b>.</li><li>Choose <b>Lock Screen</b> and tap the area below the clock.</li><li>Add <b>Lemha</b> from the list.</li></ol>iOS fixes the text size on the Lock Screen, so only short verses and hadith appear there.",
+    q2: "How do I add it to my Home Screen?",
+    a2: "Touch and hold an empty area of the Home Screen, tap <b>+</b> in the top corner and choose <b>Lemha</b>. Change the theme, text size and Arabic text in the app under <b>Edit widget</b>.",
+    q3: "The widget doesn't update or keeps showing the same verse.",
+    a3: "iOS decides when widgets refresh. Opening Lemha once usually helps. If not, remove the widget and add it again. Low Power Mode can delay updates.",
+    q4: "My Premium purchase isn't showing.",
+    a4: "In the app, tap <b>Settings → Restore purchases</b>. Make sure you are signed in with the same Apple ID. Purchases waiting for Family Sharing or parental approval turn on by themselves once approved.",
+    q5: "How do I cancel my subscription?",
+    a5: "On your iPhone go to <b>Settings → [your name] → Subscriptions → Lemha</b>. Monthly and yearly plans renew automatically unless cancelled at least 24 hours before the period ends. Apple handles all payments; we never see your payment details.",
+    q6: "What is free?",
+    a6: "All Quran and hadith content, Lock Screen and Home Screen widgets, tafsir, share cards and the Friday features are free. Premium unlocks needs mode (10 topics) and 5 premium themes.",
+    q7: "Where do the texts come from?",
+    a7: "Quran text: Tanzil (Uthmani). Translations: Elmalılı Hamdi Yazır (TR), Pickthall (EN). Tafsir: Al-Mukhtasar in Interpreting the Noble Quran, Tafsir Center for Quranic Studies (QuranEnc.com). Hadith: Bukhari, Muslim, Tirmidhi, Abu Dawud and Nawawi's Forty; only sahih and hasan, each with its source and grade. Excerpts are marked with ….",
+    q8: "I found a mistake in a text.",
+    a8: "Please send the reference (e.g. Al-Baqara 2:153, Bukhari 69) and what looks wrong to " + MAIL + ". We check every report and fix it in the next update.",
+    q9: "Do you collect my data?",
+    a9: "No. Lemha has no accounts, servers, analytics, ads or tracking. Details are in the <a href='../privacy/#en'>privacy policy</a>.",
+    contact: "<b>Still need help?</b><br>Write to us at " + MAIL + ". Including your iPhone model and iOS version helps us help you faster."
+  },
+  ar: {
+    title: "دعم لمحة", navPrivacy: "الخصوصية", h: "الدعم",
+    lead: "الأسئلة الشائعة وطرق التواصل. إن لم تجد إجابتك فراسلنا، ونرد عادةً خلال يوم أو يومين.",
+    q1: "كيف أضيف الودجت إلى شاشة القفل؟",
+    a1: "<ol><li>اضغط مطولًا على شاشة القفل ثم اختر <b>تخصيص</b>.</li><li>اختر <b>شاشة القفل</b> واضغط على المساحة أسفل الساعة.</li><li>أضف <b>Lemha</b> من القائمة.</li></ol>يحدد نظام iOS حجم الخط في شاشة القفل، لذلك تظهر هناك الآيات والأحاديث القصيرة فقط.",
+    q2: "كيف أضيفه إلى الشاشة الرئيسية؟",
+    a2: "اضغط مطولًا على مساحة فارغة في الشاشة الرئيسية، ثم اضغط <b>+</b> واختر <b>Lemha</b>. يمكنك تغيير المظهر وحجم الخط من شاشة <b>تعديل الودجت</b> داخل التطبيق.",
+    q3: "الودجت لا يتحدّث أو يعرض الآية نفسها دائمًا.",
+    a3: "نظام iOS هو من يحدد وقت تحديث الودجت. فتح التطبيق مرة واحدة يكفي غالبًا. إن لم ينجح ذلك فاحذف الودجت ثم أضفه من جديد. قد يؤخر وضع الطاقة المنخفضة التحديث.",
+    q4: "اشتريت الاشتراك المميز لكنه لا يظهر.",
+    a4: "اضغط في التطبيق على <b>الإعدادات ← استعادة المشتريات</b>، وتأكد من تسجيل الدخول بنفس Apple ID. المشتريات التي تنتظر موافقة المشاركة العائلية أو الوالدين تُفعَّل تلقائيًا بعد الموافقة.",
+    q5: "كيف ألغي الاشتراك؟",
+    a5: "على iPhone: <b>الإعدادات ← [اسمك] ← الاشتراكات ← Lemha</b>. يتجدد الاشتراكان الشهري والسنوي تلقائيًا ما لم يُلغَ قبل ٢٤ ساعة على الأقل من نهاية المدة. تتولى Apple جميع المدفوعات، ولا نرى بيانات الدفع.",
+    q6: "ما الذي يتوفر مجانًا؟",
+    a6: "جميع محتوى القرآن والحديث، وودجت شاشة القفل والشاشة الرئيسية، والتفسير، وبطاقات المشاركة، ومزايا الجمعة مجانية. الاشتراك المميز يفتح وضع الحاجات (١٠ موضوعات) و٥ مظاهر مميزة.",
+    q7: "ما مصادر النصوص؟",
+    a7: "نص القرآن: Tanzil (الرسم العثماني). التفسير: المختصر في تفسير القرآن الكريم، مركز تفسير للدراسات القرآنية (QuranEnc.com). الأحاديث: البخاري ومسلم والترمذي وأبو داود والأربعون النووية؛ الصحيح والحسن فقط، مع ذكر المصدر والدرجة لكل حديث. يُشار إلى الاقتباس بـ …",
+    q8: "وجدت خطأً في نص.",
+    a8: "أرسل لنا المرجع (مثل البقرة ٢:١٥٣ أو البخاري ٦٩) وموضع الخطأ على " + MAIL + ". نراجع كل بلاغ ونصححه في التحديث التالي.",
+    q9: "هل تجمعون بياناتي؟",
+    a9: "لا. لا توجد في لمحة حسابات ولا خوادم ولا تحليلات ولا إعلانات ولا تتبّع. التفاصيل في <a href='../privacy/#ar'>سياسة الخصوصية</a>.",
+    contact: "<b>هل ما زلت بحاجة إلى مساعدة؟</b><br>راسلنا على " + MAIL + ". ذكر طراز iPhone وإصدار iOS يساعدنا على الرد أسرع."
+  }
+};
+</script>
+<script src="../assets/i18n.js"></script>
+</body>
+</html>
