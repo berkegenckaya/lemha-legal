@@ -5,7 +5,7 @@
 //   data-alt="key"      → alt text
 
 // Set this once the app is live, e.g. "https://apps.apple.com/app/id1234567890". Empty = "coming soon" button.
-window.APP_STORE_URL = "";
+window.APP_STORE_URL = "https://apps.apple.com/app/id6819683414";
 
 (function () {
   var LANGS = ["tr", "en", "ar"];
